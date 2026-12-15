@@ -1,1 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GET OUT OF YOUR HEAD</title>
+  <meta name="description" content="Ten channels and a separate soundscape for GET OUT OF YOUR HEAD.">
+  <meta name="theme-color" content="#111111">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
 
+  <!-- HOME returns to index.html. The right menu marks this page as the current one. -->
+  <a class="home-link" href="index.html">HOME</a>
+  <nav class="pages" aria-label="Pages">
+    <ul>
+      <li><a href="get-out-of-your-head.html" aria-current="page">GET OUT OF YOUR HEAD</a></li>
+      <li><a href="about.html">ABOUT</a></li>
+    </ul>
+  </nav>
+
+  <main id="content" class="room">
+    <div class="wide">
+      <h1>GET OUT OF YOUR HEAD</h1>
+
+      <!-- Soundscape. A normal audio player. It does not start or loop by itself, so it stays separate from the videos.
+           The file incantation.m4a must sit in the same folder as this page. -->
+      <figure class="sound">
+        <figcaption>SOUNDSCAPE</figcaption>
+        <audio controls preload="none" src="incantation.m4a">
+          Incantation soundscape
+        </audio>
+      </figure>
+
+      <!-- Ten channels, in the current order. Each iframe is its own player with its own sound.
+           YouTube uses the privacy-enhanced embed. The first channel is Vimeo. -->
+      <ol class="channels">
+        <li class="channel">
+          <header><span>01</span><span>GET OUT OF YOUR HEAD</span></header>
+          <div class="player">
+            <iframe src="https://player.vimeo.com/video/1255390264?title=0&byline=0&portrait=0&dnt=1" title="GET OUT OF YOUR HEAD" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          </div>
+        </li>
+        <li class="channel">
+          <header><span>02</span><span>EYES</span></header>
+          <div class="player">
+            <iframe src="https://www.youtube-nocookie.com/embed/6oSElyO_Ki0?rel=0&modestbranding=1&playsinline=1" title="EYES" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          </div>
+        </li>
+        <li class="channel">
+          <header><span>03</span><span>PILL</span></header>
+          <div class="player">
+            <iframe src="https://www.youtube-nocookie.com/embed/0fq_wjvr4is?rel=0&modestbranding=1&playsinline=1" title="PILL" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          </div>
+        </li>
+        <li class="channel">
+          <header><span>04</span><span>FLOAT</span></header>
+          <div class="player">
+            <iframe src="https://www.youtube-nocookie.com/embed/uAobOMbGDH8?rel=0&modestbranding=1&playsinline=1" title="FLOAT" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          </div>
+        </li>
+        <li class="channel">
+          <header><span>05</span><span>TRAPPED</span></header>
+          <div class="player">
+            <iframe src="https://www.youtube-nocookie.com/embed/Hl9nRDGb6HA?rel=0&modestbranding=1&playsinline=1" title="TRAPPED" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          </div>
+        </li>
+        <li class="channel">
+          <header><span>06</span><span>VICE</span></header>
+          <div class="player">
+            <iframe src="https://www.youtube-nocookie.com/embed/XStr0qpffMM?rel=0&modestbranding=1&playsinline=1" title="VICE" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          </div>
+        </li>
+        <li class="channel">
+          <header><span>07</span><span>YOUU ARE NOT ALONE</span></header>
+          <div class="player">
+            <iframe src="https://www.youtube-nocookie.com/embed/N4xuMZlQR2I?rel=0&modestbranding=1&playsinline=1" title="YOUU ARE NOT ALONE" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          </div>
+        </li>
+        <li class="channel">
+          <header><span>08</span><span>CALL</span></header>
+          <div class="player">
+            <iframe src="https://www.youtube-nocookie.com/embed/wSztEUS4d-s?rel=0&modestbranding=1&playsinline=1" title="CALL" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          </div>
+        </li>
+        <li class="channel">
+          <header><span>09</span><span>THERE IS HOPE</span></header>
+          <div class="player">
+            <iframe src="https://www.youtube-nocookie.com/embed/XQvxhDJa4H8?rel=0&modestbranding=1&playsinline=1" title="THERE IS HOPE" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          </div>
+        </li>
+        <li class="channel">
+          <header><span>10</span><span>SEEK HELP</span></header>
+          <div class="player">
+            <iframe src="https://www.youtube-nocookie.com/embed/z37qxjMF5UY?rel=0&modestbranding=1&playsinline=1" title="SEEK HELP" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </main>
+
+  <footer>
+    <a class="banner" href="https://988lifeline.org">
+      <img src="988-banner.jpg" alt="Call or text 988, Mental Health Lifeline" width="1000" height="244">
+    </a>
+  </footer>
+</body>
+</html>

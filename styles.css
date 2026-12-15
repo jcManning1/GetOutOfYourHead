@@ -1,1 +1,296 @@
+/* Shared look for every page.
+   Ink background, paper text, signal yellow marks, system monospace type. */
 
+:root {
+  --ink: #111111;
+  --paper: #f3f1ea;
+  --signal: #ffe14d;
+  --haze: #c6c4bc;
+  --graphite: #3a3a36;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--ink);
+}
+
+body {
+  margin: 0;
+  background: var(--ink);
+  color: var(--paper);
+  font-family: ui-monospace, "Cascadia Mono", "Segoe UI Mono", "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace;
+  font-size: 1rem;
+  line-height: 1.55;
+}
+
+::selection {
+  background: var(--signal);
+  color: var(--ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--signal);
+  outline-offset: 3px;
+}
+
+.skip {
+  position: absolute;
+  left: -999px;
+  top: 0.75rem;
+  background: var(--signal);
+  color: var(--ink);
+  padding: 0.5rem 0.75rem;
+}
+
+.skip:focus {
+  left: 0.75rem;
+  z-index: 50;
+}
+
+/* Fixed corner navigation. HOME only appears off the home page. */
+
+.home-link,
+.pages {
+  position: fixed;
+  top: 0;
+  z-index: 40;
+  background: var(--ink);
+}
+
+.home-link {
+  left: 0;
+  display: flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: 0 1rem;
+  border-right: 4px solid var(--signal);
+  color: var(--paper);
+  font-size: 0.875rem;
+  letter-spacing: 0.12em;
+  text-decoration: none;
+}
+
+.home-link:hover {
+  color: var(--signal);
+}
+
+.pages {
+  right: 0;
+  border-left: 4px solid var(--signal);
+}
+
+.pages ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.pages li + li,
+.pages li:first-child {
+  border-bottom: 1px solid rgba(243, 241, 234, 0.15);
+}
+
+.pages li:last-child {
+  border-bottom: 0;
+}
+
+.pages a {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  min-height: 2.75rem;
+  padding: 0 1rem;
+  color: var(--paper);
+  font-size: 0.875rem;
+  letter-spacing: 0.12em;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.pages a:hover {
+  color: var(--signal);
+}
+
+.pages a[aria-current="page"] {
+  background: var(--signal);
+  color: var(--ink);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.montage {
+  aspect-ratio: 16 / 9;
+  max-height: 100dvh;
+  width: 100%;
+  background: var(--ink);
+}
+
+.montage iframe,
+.player iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.sheet {
+  border-top: 1px solid var(--signal);
+  padding: 6rem 1.25rem 5rem;
+}
+
+.narrow {
+  max-width: 42rem;
+  margin-inline: auto;
+}
+
+.wide {
+  max-width: 48rem;
+  margin-inline: auto;
+}
+
+.kicker {
+  margin: 0;
+  color: var(--signal);
+  font-size: 0.875rem;
+  letter-spacing: 0.12em;
+}
+
+h1,
+h2 {
+  margin: 1rem 0 0;
+  font-size: clamp(1.875rem, 4vw, 2.25rem);
+  font-weight: 400;
+  line-height: 1.15;
+}
+
+.room {
+  padding: 8rem 1.25rem 6rem;
+}
+
+.room h1 {
+  margin-top: 0;
+  font-size: clamp(1.875rem, 5vw, 3rem);
+}
+
+.copy {
+  margin-top: 2rem;
+}
+
+.copy p,
+.notes p {
+  margin: 0 0 1.25rem;
+  color: var(--haze);
+}
+
+.lead {
+  color: var(--paper);
+}
+
+.block-title {
+  margin: 3.5rem 0 0;
+  color: var(--signal);
+  font-size: 0.875rem;
+  font-weight: 400;
+  letter-spacing: 0.12em;
+}
+
+.notes {
+  margin-top: 1.5rem;
+}
+
+.sound {
+  margin: 2rem 0 0;
+}
+
+.sound figcaption {
+  margin-bottom: 0.75rem;
+  color: var(--signal);
+  font-size: 0.875rem;
+  letter-spacing: 0.12em;
+}
+
+audio {
+  display: block;
+  width: 100%;
+  accent-color: var(--signal);
+}
+
+.channels {
+  list-style: none;
+  margin: 4rem auto 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.channel {
+  border: 1px solid rgba(243, 241, 234, 0.2);
+}
+
+.channel header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid rgba(243, 241, 234, 0.2);
+  font-size: 0.875rem;
+}
+
+.channel header span:first-child {
+  color: var(--signal);
+}
+
+.channel header span:last-child {
+  color: var(--haze);
+  letter-spacing: 0.12em;
+}
+
+.player {
+  aspect-ratio: 16 / 9;
+  background: var(--ink);
+}
+
+.page {
+  min-height: 100dvh;
+  padding: 8rem 1.25rem 6rem;
+}
+
+.banner {
+  display: block;
+  background: var(--signal);
+}
+
+.banner img {
+  display: block;
+  width: 100%;
+  max-width: 64rem;
+  margin-inline: auto;
+}
+
+@media (min-width: 640px) {
+  .sheet,
+  .room,
+  .page {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+
+  .sheet {
+    padding-top: 7rem;
+    padding-bottom: 7rem;
+  }
+}
